@@ -402,12 +402,14 @@ export class HomePage {
 
   navigate(n) {
     if (n == '1') {
-      this.all_photos = true;
-      this.all_folders = false;
+      // this.all_photos = true;
+      // this.all_folders = false;
+      this.config.navigate('home')
     }
     if (n == '2') {
-      this.all_photos = false;
-      this.all_folders = true;
+      // this.all_photos = false;
+      // this.all_folders = true;
+      this.config.navigate('folder-data')
     }
   }
 
